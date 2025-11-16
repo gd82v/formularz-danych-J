@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz danych</title>
+    <link rel="stylesheet" href="styleA.css">
+</head>
+<body>
+
+    <section class="baner">
+        <h1>PODAJ SWOJE DANE</h1>
+    </section>
+
+    <section class="main">
+        <form action="kod.php" method="post">
+        <h3>DANE OSOBISTE</h3>
+        <label for="imie"></label>
+        <input type="text" value="First name" name="name">
+        <label for="nazwisko"></label>
+        <input type="text" value="Last name" name="nazwisko">
+        <label for="wiek">Wiek:</label>
+        <select name="wiek">
+            <option value="17">< 17</option>
+            <option value="18-24">18-24</option>
+            <option value="25-30">25-30</option>
+            <option value="31-40">31-40</option>
+            <option value="41-50">41-50</option>
+            <option value="51-60">51-60</option>
+            <option value="61-70">61-70</option>
+            <option value="70">> 70</option>
+        </select>
+        <label for="plec">Płeć:</label>
+        <input type="radio" name="plec" value="Mężczyzna">Mężczyzna
+        <input type="radio" name="plec" value="Kobieta">Kobieta
+        <input type="radio" name="plec" value="Inna">Inna
+
+    <section id="line"></section>
+
+        <p>+48</p>
+        <label for="telefon"></label>
+        <input type="number" value="Phone number" maxlength="9" name="telefon">
+        <label for="adres">Home adres:</label>
+        <input type="text" name="adres">
+        <label for="email"></label>
+        <input type="text" value="Email" name="email">
+        <label for="haslo"></label>
+        <input type="password" value="Password" name="haslo">
+        <input type="submit" value="Wyślij" name="submit">
+        </form>
+    </section>
+
+</body>
+</html>
